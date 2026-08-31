@@ -5,13 +5,12 @@ To have context of the comments, see the functions from the utils package
 """
 
 from utils.functions import *
-from variables import *
+from assets.variables import *
 
 # INI 1: Installing Python
 # This problem displays the zen of python by importing this
 
 print("\nINI 1: Why Python?\n")
-import this
 
 # INI 2: Variables and Some Arithmetic
 # x ** y is used to raise x to a power of y. Also, you can use fractional powers to give the square root of a number.
@@ -38,7 +37,7 @@ add_odds(100, 200)
 # :: void second position means go to the end line,
 # and 2 is the step jump, so starting at 1 we jump to every even line until the end.
 print("\nINI 4: Reading and writing\n")
-get_even_lines('text_1.txt')
+get_even_lines('assets/text_1.txt')
 
 # INI 6: Intro to Python dictionary
 # The problem asks to count the number of occurrences of each word in a string.
