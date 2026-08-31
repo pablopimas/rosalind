@@ -1,4 +1,4 @@
-from adn.functions import *
+from dna.functions import *
 from utils.functions import *
 from assets.variables import *
 
