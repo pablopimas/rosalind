@@ -24,7 +24,7 @@ def get_even_lines(file_path: str) -> None:
         print(''.join(f.readlines()[1::2]))
 
 
-def count_char_occurrence(text: str, *chars) -> None:
+def count_char_occurrence(text: str, chars: list[str]) -> None:
     count = collections.Counter(text)
     print(' '.join([str(count[char]) for char in chars]))
 
@@ -32,5 +32,5 @@ def count_char_occurrence(text: str, *chars) -> None:
 def count_words_occurrence(text: str) -> None:
     #count = collections.Counter(text.split())
     #print('\n'.join([f'{word} {count[word]}' for word in collections.Counter(text.split())]))
-    for k, v in collections.Counter(text.split()).items():
-        print(k, v)
+    for key, value in collections.Counter(text.split()).items():
+        print(key, value)
