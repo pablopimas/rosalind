@@ -30,7 +30,12 @@ print('4 FIB Rabbits and Recurrence Relations')
 print(dynamic_progression(5, 3))
 
 print('Recurrence vs. dynamic time comparison')
-rec_t = timeit(lambda: recurrence_progression(35, 5), number=10)
+rec_t = timeit(lambda: recurrence_progression(20, 5), number=10)
 print(f'Recurrence: {rec_t:.6f} seconds')
-dyn_t = timeit(lambda: dynamic_progression(35, 5), number=10)
+dyn_t = timeit(lambda: dynamic_progression(20, 5), number=10)
 print(f'Dynamic: {dyn_t:.6f} seconds')
+
+# 5
+print('5 Computing GC Content')
+gc_content = get_fasta_gc_content('assets/fasta_dna.txt')
+print(*max(gc_content.items(), key=lambda kv: kv[1]))

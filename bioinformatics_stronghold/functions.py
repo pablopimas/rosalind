@@ -37,9 +37,33 @@ def dynamic_progression(n: int, k: int)->int:
         previous, current = current, current + k * previous
     return current
 
+def get_fasta_gc_content(file_path: str) -> dict[str, float]:
+    registries: dict[str, float] = {}
+    seq_id: str | None = None
+    gc_count = 0
+    total = 0
 
+    def flush() -> None:
+        nonlocal seq_id, gc_count, total
+        if seq_id is not None and total:
+            registries[seq_id] = round((gc_count / total) * 100, 6)
 
+    with open(file_path, "r") as f:
+        for raw_line in f:
+            line = raw_line.strip()
+            if not line:
+                continue
 
+            if line[0] == ">":
+                flush()
+                seq_id = line[1:]
+                gc_count = 0
+                total = 0
+            else:
+                u = line.upper()
+                total += len(u)
+                gc_count += u.count("G") + u.count("C")
 
-
+    flush()
+    return registries
 
