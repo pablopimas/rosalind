@@ -41,4 +41,8 @@ https://rosalind.info/
 
 ## Language
 
-All solutions in this repository are implemented in Python.
+All solutions in this repository are implemented in Python
+
+## Author
+
+All solutions are written by Pablo Pimas, and the code is free for learning and use under your own reponsability.
