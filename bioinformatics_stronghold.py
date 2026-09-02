@@ -39,3 +39,5 @@ print(f'Dynamic: {dyn_t:.6f} seconds')
 print('5 Computing GC Content')
 gc_content = get_fasta_gc_content('assets/fasta_dna.txt')
 print(*max(gc_content.items(), key=lambda kv: kv[1]))
+
+# 6
